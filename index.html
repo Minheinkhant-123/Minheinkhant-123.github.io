@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Min Hein Khant | Backend software engineer</title>
+<meta name="description" content="Portfolio of Min Hein Khant, a backend software engineer working in C#, .NET and SQL Server on banking and enterprise systems.">
+<meta property="og:title" content="Min Hein Khant, backend software engineer">
+<meta property="og:description" content="Selected banking projects, experience, skills and contact details.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1726);--ink:light-dark(#10223a,#eaf3fa);--mut:light-dark(#43566e,#a9bccd);--line:light-dark(#10223a26,#ffffff2e);--sky:light-dark(#4fb3e8,#123f61);--sky2:light-dark(#2f97d3,#0d3049);--far:light-dark(#7cc8f0,#1a5078);--deep:light-dark(#10223a,#050d17);--deep2:light-dark(#1f3c60,#1b3654);--paper:light-dark(#fff,#dcebf6);--shade:light-dark(#c5dcec,#93b0c6);--or:#ff7a1a;--or2:#c9540a;--navy:#10223a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:Outfit,"Trebuchet MS",sans-serif;font-weight:600;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,48px)}h3{font-size:clamp(23px,2.6vw,30px);line-height:1.12}
+p{margin:0}a{color:inherit;text-underline-offset:4px}ul{margin:0;padding:0;list-style:none}
+.band{padding:clamp(44px,6vw,88px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:8px 20px;border:2px solid var(--navy);border-radius:10px;background:var(--or);color:var(--navy);font:600 16px/1.2 Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#ff9447}.btn.alt{background:var(--paper)}.btn.alt:hover{background:var(--shade)}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}.sky :focus-visible{outline-color:var(--ink)}
+.sky{background:var(--sky)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 24px;padding:14px max(5vw,16px) 0}
+nav div{display:flex;flex-wrap:wrap;gap:0 20px}nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:500;text-decoration:none}nav a:hover{text-decoration:underline}
+nav>a{font:600 19px Outfit,sans-serif}
+header{position:relative;overflow:clip}
+.hero{display:grid;gap:28px clamp(24px,4vw,64px);align-items:center;padding:clamp(20px,3vw,36px) max(5vw,16px) clamp(28px,4vw,52px);max-width:calc(1240px + 10vw);margin:auto}
+.who{display:flex;align-items:center;gap:18px;margin-bottom:22px}
+.who img{width:104px;height:120px;object-fit:cover;object-position:50% 20%;border-radius:14px;border:3px solid var(--paper);flex:none}
+.who p{font:600 clamp(18px,2vw,22px)/1.25 Outfit,sans-serif}
+h1{font-size:clamp(42px,6vw,66px)}
+.lead{margin:18px 0 24px;font-size:clamp(17px,1.5vw,19px);max-width:52ch}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.hero>div{position:relative;z-index:1}figure{margin:0}figure svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{font-family:Outfit,sans-serif;font-weight:600}
+.play{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:14px}
+.play p{flex:1 1 220px;font-weight:500;min-height:3.2em;display:flex;align-items:center}
+figcaption{font-size:13.5px;margin-top:6px}
+.blk{fill:var(--deep);transition:fill .2s}.blk+text{fill:#fff;transition:fill .2s}
+.api .blk,.db .blk{fill:var(--paper)}.api .blk~text,.db text{fill:var(--navy)}
+[data-s="1"] .api .blk,[data-s="2"] .s2 .blk,[data-s="3"] .s3 .blk,[data-s="4"] .s4 .blk,[data-s="5"] .db .blk{fill:var(--or)}
+[data-s="2"] .s2 text,[data-s="3"] .s3 text,[data-s="4"] .s4 text{fill:var(--navy)}
+.done{opacity:0}[data-s="6"] .done{opacity:1}[data-s="6"] .due{opacity:0}
+#tap{cursor:pointer}
+@media(max-width:480px){nav{font-size:15px}nav div{gap:0 14px;width:100%;justify-content:space-between}}
+@media(min-width:680px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1.12fr)}}
+</style>
+<header class="sky" id="top">
+<nav aria-label="Sections"><a href="#top">Min Hein Khant</a><div><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></div></nav>
+<div class="hero">
+<div>
+<div class="who"><img src="data:image/webp;base64,
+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
+RbAh4ltktbpR7vId98RMIiMUAA==
+" alt="Portrait of Min Hein Khant" width="104" height="120"><p>Backend software engineer, .NET and microservices</p></div>
+<h1>Min Hein Khant</h1>
+<p class="lead">I build and support production systems for banks and enterprise clients in C#, .NET Core and SQL Server. That covers digital wallet backends, REST APIs and third-party integrations, L3 production support and CI/CD delivery in regulated environments.</p>
+<div class="row"><a class="btn" href="#contact">Get in touch</a><a class="btn alt" href="#work">See my work</a></div>
+</div>
+<figure>
+<svg id="sys" data-s="0" viewBox="0 0 560 548" role="img" aria-label="Illustration of a wallet backend: a phone sends a payment to a REST API, which passes it through accounts, transactions and integrations services to a SQL Server database.">
+<g fill="var(--far)"><path d="M150 62a34 34 0 0 1 64-14 26 26 0 0 1 42 18 20 20 0 0 1-2 40H152a22 22 0 0 1-2-44z"/><circle cx="560" cy="430" r="70"/></g>
+<path d="M-900 452C-300 420 60 430 300 444S900 436 1500 460V2400H-900z" fill="var(--sky2)"/>
+<path d="M30 456H214L244 474H52z" fill="var(--navy)" opacity=".28"/>
+<ellipse cx="462" cy="520" rx="96" ry="17" fill="var(--navy)" opacity=".28"/>
+<g fill="none" stroke="var(--paper)" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><path d="M180 245H341M341 101V321M341 101H380M341 321H380M444 90V430M520 321H1100"/></g>
+<path id="route" d="M212 245H341V101H444V430" fill="none"/>
+<g id="pkt" transform="translate(212 245)"><circle r="16" fill="var(--or)" stroke="var(--navy)" stroke-width="3"/><path d="M-6 0H6M2-5 7 0 2 5" fill="none" stroke="var(--navy)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="tap">
+<rect x="22" y="76" width="180" height="384" rx="32" fill="var(--deep2)"/><rect x="12" y="70" width="180" height="384" rx="32" fill="var(--deep)"/>
+<rect x="22" y="80" width="160" height="364" rx="23" fill="var(--paper)"/><rect x="74" y="90" width="56" height="13" rx="6.5" fill="var(--deep)"/>
+<text x="38" y="140" font-size="24" fill="var(--navy)">Wallet app</text>
+<rect x="36" y="158" width="132" height="84" rx="12" fill="#4fb3e8"/><path d="M36 212c40-34 84 12 132-26v44a12 12 0 0 1-12 12H48a12 12 0 0 1-12-12z" fill="#2f97d3"/><rect x="48" y="172" width="24" height="18" rx="4" fill="#fff"/>
+<g class="due"><text x="102" y="296" font-size="28" text-anchor="middle" fill="var(--navy)">25,000 Ks</text><rect x="58" y="316" width="88" height="9" rx="4.5" fill="var(--shade)"/><rect x="36" y="378" width="132" height="48" rx="12" fill="var(--or)"/><text x="102" y="410" font-size="24" text-anchor="middle" fill="var(--navy)">Pay</text></g>
+<g class="done"><circle cx="102" cy="318" r="40" fill="var(--or)"/><path d="M83 319 97 333 122 304" fill="none" stroke="var(--navy)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><text x="102" y="406" font-size="28" text-anchor="middle" fill="var(--navy)">Paid</text></g>
+</g>
+<g class="api"><path d="M236 152 250 138H326L312 152z" fill="var(--paper)"/><path d="M312 152 326 138V326L312 340z" fill="var(--shade)"/><rect class="blk" x="236" y="152" width="76" height="188"/><path d="M236 152H312" stroke="var(--shade)" stroke-width="2"/><text x="274" y="240" font-size="25" text-anchor="middle">REST</text><text x="274" y="268" font-size="25" text-anchor="middle">API</text></g>
+<g class="s2"><path d="M356 64 370 50H546L532 64z" fill="#5d7ea3"/><path d="M532 64 546 50V124L532 138z" fill="var(--deep2)"/><rect class="blk" x="356" y="64" width="176" height="74"/><text x="444" y="110" font-size="25" text-anchor="middle">Accounts</text></g>
+<g class="s3"><path d="M356 174 370 160H546L532 174z" fill="#5d7ea3"/><path d="M532 174 546 160V234L532 248z" fill="var(--deep2)"/><rect class="blk" x="356" y="174" width="176" height="74"/><text x="444" y="220" font-size="25" text-anchor="middle">Transactions</text></g>
+<g class="s4"><path d="M356 284 370 270H546L532 284z" fill="#5d7ea3"/><path d="M532 284 546 270V344L532 358z" fill="var(--deep2)"/><rect class="blk" x="356" y="284" width="176" height="74"/><text x="444" y="330" font-size="25" text-anchor="middle">Integrations</text></g>
+<g class="db"><path class="blk" d="M364 420V506A80 20 0 0 0 524 506V420z"/><path d="M502 433.8V519.8A80 20 0 0 0 524 506V420A80 20 0 0 1 502 433.8z" fill="var(--shade)"/><ellipse cx="444" cy="420" rx="80" ry="20" fill="var(--paper)" stroke="var(--shade)" stroke-width="3"/><text x="433" y="487" font-size="23" text-anchor="middle">SQL Server</text></g>
+</svg>
+<div class="play"><button class="btn" id="pay" type="button">Send a payment</button><p id="say" aria-live="polite">Follow one payment from the phone to the database.</p></div>
+<figcaption>A simplified wallet backend drawn for this page, not a real bank's system.</figcaption>
+</figure>
+</div>
+</header>
+
+<style>
+.two{display:grid;gap:22px;margin-top:clamp(24px,3vw,40px)}
+.job{border-radius:20px;overflow:clip;display:flex;flex-direction:column;background:var(--deep2);color:#fff}
+.job.o{background:var(--or);color:var(--navy)}
+.job svg{display:block;width:100%;height:auto}
+.job>div{padding:clamp(20px,2.6vw,34px);display:flex;flex-direction:column;gap:12px;flex:1}
+.job .at{font-weight:600}.job ul{display:grid;gap:8px;margin-top:4px}.job li{padding-left:20px;position:relative}.job li::before{content:"";position:absolute;left:0;top:.62em;width:9px;height:9px;border-radius:50%;background:var(--or)}.job.o li::before{background:var(--navy)}
+@media(min-width:680px){.two{grid-template-columns:1fr 1fr}}
+</style>
+<main>
+<section class="band" id="work"><div class="in">
+<h2>Selected work</h2>
+<div class="two">
+<article class="job">
+<svg viewBox="0 0 560 250" aria-hidden="true"><rect width="560" height="250" fill="#4fb3e8"/><path d="M0 196C160 176 380 184 560 200V250H0z" fill="#2f97d3"/><path d="M70 216H330L372 232H104z" fill="#10223a" opacity=".3"/><g transform="rotate(-9 180 90)"><rect x="106" y="34" width="190" height="110" rx="12" fill="#ff7a1a"/><rect x="106" y="54" width="190" height="20" fill="#c9540a"/></g><rect x="96" y="56" width="196" height="110" rx="12" fill="#fff"/><rect x="112" y="72" width="34" height="24" rx="5" fill="#c5dcec"/><path d="M58 104a16 16 0 0 1 16-16H320a16 16 0 0 1 16 16V206a16 16 0 0 1-16 16H74a16 16 0 0 1-16-16z" fill="#10223a"/><path d="M58 104a16 16 0 0 1 16-16H320a16 16 0 0 1 16 16v6H58z" fill="#2c5078"/><path d="M336 134H284a21 21 0 0 0 0 42H336z" fill="#1f3c60"/><circle cx="288" cy="155" r="8" fill="#ff7a1a"/><g fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"><path d="M340 134C400 134 390 58 446 58H458M340 155H458M340 176C400 176 390 214 446 214H458"/></g><g fill="#10223a"><rect x="458" y="38" width="44" height="40" rx="8"/><rect x="458" y="135" width="44" height="40" rx="8"/><rect x="458" y="194" width="44" height="40" rx="8"/></g><g stroke="#fff" stroke-width="6" stroke-linecap="round"><path d="M506 49H520M506 67H520M506 146H520M506 164H520M506 205H520M506 223H520"/></g></svg>
+<div><h3>Digital wallet backend</h3><p class="at">UAB Bank, Yangon</p><p>ASP.NET services behind a bank-issued wallet, covering accounts, transactions and third-party integrations.</p>
+<ul><li>RESTful APIs that extended what the platform could do</li><li>Requirements gathered directly from business stakeholders</li><li>Built in line with banking regulations and security requirements</li></ul></div>
+</article>
+<article class="job o">
+<svg viewBox="0 0 560 250" aria-hidden="true"><rect width="560" height="250" fill="#c5dcec"/><path d="M0 206C180 190 400 194 560 210V250H0z" fill="#9dc3dc"/><path d="M120 206 260 238 420 210 280 184z" fill="#10223a" opacity=".25"/>
+<g id="slabs"><path d="M110 176V198L250 238V216z" fill="#10223a"/><path d="M390 176V198L250 238V216z" fill="#1f3c60"/><path d="M250 136 390 176 250 216 110 176z" fill="#2c5078"/><path d="M110 140V162L250 202V180z" fill="#10223a"/><path d="M390 140V162L250 202V180z" fill="#1f3c60"/><path d="M250 100 390 140 250 180 110 140z" fill="#2c5078"/><path d="M200 104V126L340 166V144z" fill="#c9540a"/><path d="M480 104V126L340 166V144z" fill="#a34205"/><path d="M340 64 480 104 340 144 200 104z" fill="#ff7a1a"/><path d="M110 68V90L250 130V108z" fill="#10223a"/><path d="M390 68V90L250 130V108z" fill="#1f3c60"/><path d="M250 28 390 68 250 108 110 68z" fill="#2c5078"/></g></svg>
+<div><h3>Core banking upgrades</h3><p class="at">ACE Data Systems, Yangon</p><p>Long-running C# and SQL Server modules, modernised without breaking legacy behaviour.</p>
+<ul><li>Backend features and stored procedures in C#/.NET and SQL Server</li><li>Data access through Entity Framework</li><li>Designs and handovers documented in Confluence for the wider team</li></ul></div>
+</article>
+</div>
+</div></section>
+
+<style>
+#experience{padding-top:0}
+.role{display:grid;gap:8px 48px;padding:28px 0;border-top:3px solid var(--ink)}
+.role:first-of-type{margin-top:clamp(24px,3vw,40px)}
+.role .when{font:600 20px/1.3 Outfit,sans-serif}.role .co{font-weight:600;margin-top:6px}.mut{color:var(--mut)}
+.role ul{display:grid;gap:9px;margin-top:12px;max-width:70ch}.role li{padding-left:22px;position:relative}.role li::before{content:"";position:absolute;left:0;top:.62em;width:9px;height:9px;border-radius:50%;background:var(--or)}
+@media(min-width:680px){.role{grid-template-columns:minmax(0,1fr) minmax(0,2.1fr)}}
+</style>
+<section class="band" id="experience"><div class="in">
+<h2>Experience</h2>
+<article class="role"><div><p class="when">Jun 2023 – Nov 2024</p><p class="co">Partner Associates International Pte Ltd</p><p class="mut">Yangon, Myanmar<br>Enterprise web applications</p></div>
+<div><h3>Developer</h3><ul><li>Built and maintained .NET Core web applications, tuning queries and service layers to keep response times stable as usage grew.</li><li>Provided L3 production support: triaged incidents, traced root causes across app and infrastructure, and coordinated fixes with infra teams.</li><li>Ran UAT support, application setup and system security controls for client releases.</li><li>Worked day to day with designers, product managers and QA to ship features on schedule.</li><li>Streamlined deployments with CI/CD pipelines and disciplined version control.</li></ul></div></article>
+<article class="role"><div><p class="when">Jan 2022 – Jul 2022</p><p class="co">UAB Bank</p><p class="mut">Yangon, Myanmar<br>Digital wallet platform</p></div>
+<div><h3>Executive, Software Development</h3><ul><li>Developed wallet backend services in ASP.NET supporting core banking operations.</li><li>Implemented RESTful APIs and integrated third-party services to extend platform capability.</li><li>Fed business stakeholders' feedback into each development cycle.</li><li>Partnered with internal teams to integrate solutions in line with banking regulations and security requirements.</li></ul></div></article>
+<article class="role"><div><p class="when">Jan 2020 – Jul 2021</p><p class="co">ACE Data Systems</p><p class="mut">Yangon, Myanmar<br>Banking systems</p></div>
+<div><h3>Junior Backend Developer</h3><ul><li>Maintained and upgraded existing banking systems as business requirements and platforms evolved.</li><li>Wrote backend features and stored procedures in C#/.NET and SQL Server, with Entity Framework data access.</li><li>Tracked work in JIRA and documented designs and handovers in Confluence for the wider team.</li></ul></div></article>
+</div></section>
+
+<style>
+#skills h2{padding:0 max(5vw,16px) clamp(22px,3vw,36px)}#skills h2 span{display:block;max-width:1240px;margin:auto}
+.lay{padding:clamp(20px,2.6vw,34px) max(5vw,16px)}.lay>div{max-width:1240px;margin:auto;display:grid;gap:8px 48px;align-items:baseline}
+.lay h3{font-size:20px}.lay ul{display:flex;flex-wrap:wrap;gap:6px clamp(18px,2.4vw,34px)}
+.lay li{font:600 clamp(20px,2.3vw,28px)/1.25 Outfit,sans-serif}
+.l1{background:light-dark(#c5dcec,#1a4a6e)}.l2{background:var(--deep);color:#fff;padding-block:clamp(34px,4.6vw,60px)}.l2 li{font-size:clamp(25px,3.4vw,42px)}.l2 h3{color:var(--or)}.l3{background:var(--sky)}.l4{background:var(--or);color:var(--navy)}
+@media(min-width:680px){.lay>div{grid-template-columns:minmax(0,1fr) minmax(0,4.2fr)}}
+</style>
+<section id="skills">
+<h2><span>Skills, from the screen down</span></h2>
+<div class="lay l1"><div><h3>Frontend</h3><ul><li>Angular</li><li>JavaScript</li><li>Razor Pages</li><li>HTML</li><li>CSS</li></ul></div></div>
+<div class="lay l2"><div><h3>Backend</h3><ul><li>C#</li><li>.NET / .NET Core</li><li>ASP.NET</li><li>Entity Framework</li><li>REST API design</li><li>Microservices</li><li>Java</li><li>PHP</li></ul></div></div>
+<div class="lay l3"><div><h3>Data</h3><ul><li>SQL Server</li><li>SSIS</li><li>Power BI</li></ul></div></div>
+<div class="lay l4"><div><h3>Platform</h3><ul><li>AWS</li><li>Windows Server &amp; IIS</li><li>CI/CD</li><li>BPMN &amp; workflow automation</li><li>JIRA</li><li>Confluence</li></ul></div></div>
+</section>
+
+<style>
+.edu{display:grid;gap:28px clamp(28px,4vw,56px);margin-top:clamp(24px,3vw,40px)}
+.edu article{border-top:3px solid var(--ink);padding-top:18px}.edu h3{margin-bottom:8px}
+.now{display:inline-block;background:var(--or);color:var(--navy);font-weight:600;padding:3px 12px;border-radius:7px;margin-top:10px}
+.edu .sm h3{font-size:21px}
+@media(min-width:680px){.edu{grid-template-columns:1fr 1fr}}
+</style>
+<section class="band" id="education"><div class="in">
+<h2>Education</h2>
+<div class="edu">
+<article><h3>MSc Software Engineering</h3><p>Asia Pacific University of Technology &amp; Innovation (APU), Malaysia</p><p class="now">Started Dec 2025, in progress</p></article>
+<article><h3>BSc (Hons) Information Technology, Computing</h3><p>University of Greenwich, United Kingdom</p><p class="mut">2020 – 2021</p></article>
+<article class="sm"><h3>NCC Level 5 Diploma</h3><p>KMD Institute, Yangon</p><p class="mut">2019 – 2020</p></article>
+<article class="sm"><h3>NCC Level 4 Diploma</h3><p>KMD Institute, Yangon</p><p class="mut">2018 – 2019</p></article>
+</div>
+</div></section>
+</main>
+
+<style>
+.end{display:grid;gap:28px 48px;align-items:end}
+.mail{display:block;font:600 clamp(24px,4.4vw,50px)/1.15 Outfit,sans-serif;margin:18px 0 20px;overflow-wrap:anywhere}
+.end dl{margin:0;display:grid;gap:14px}.end dt{font-size:15px}.end dd{margin:0;font:600 21px/1.3 Outfit,sans-serif}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;margin-top:clamp(36px,5vw,64px);padding-top:14px;border-top:2px solid var(--ink)}
+.foot a{display:inline-flex;align-items:center;min-height:44px}.foot p{display:flex;align-items:center}
+@media(min-width:680px){.end{grid-template-columns:minmax(0,2.4fr) minmax(0,1fr)}}
+</style>
+<footer class="band sky" id="contact" style="padding-bottom:20px"><div class="in">
+<div class="end"><div><h2>Contact</h2><a class="mail" href="mailto:minjiisminji6@gmail.com">minjiisminji6@gmail.com</a><button class="btn" id="copy" type="button">Copy email address</button></div>
+<dl><div><dt>Phone</dt><dd><a href="tel:+60139875492">+60 13 987 5492</a></dd></div><div><dt>GitHub</dt><dd><a href="https://github.com/Minheinkhant-123">Minheinkhant-123</a></dd></div><div><dt>Based in</dt><dd>Selangor, Malaysia</dd></div></dl></div>
+<div class="foot"><p>Min Hein Khant, backend software engineer</p><a href="#top">Back to top</a></div>
+</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),sys=$('sys'),route=$('route'),pkt=$('pkt'),say=$('say'),pay=$('pay');
+const still=matchMedia('(prefers-reduced-motion:reduce)');
+// at = distance along the route where each step happens
+const steps=[
+ {at:62,t:'The REST API receives the request and checks who is asking.'},
+ {at:376,t:'Accounts confirms the money is there.'},
+ {at:486,t:'Transactions records the payment.'},
+ {at:596,t:'Integrations tells the third party.'},
+ {at:702,t:'SQL Server keeps the permanent record.'},
+];
+let run=0;
+const put=d=>{const p=route.getPointAtLength(d);pkt.setAttribute('transform',`translate(${p.x} ${p.y})`)};
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+const move=(a,b,me)=>new Promise(r=>{
+  if(still.matches){put(b);return r()}
+  const t0=performance.now(),ms=250+Math.abs(b-a)*2.2;
+  const f=t=>{if(me!==run)return r();const k=Math.min(1,Math.max(0,(t-t0)/ms));put(a+(b-a)*k*k*(3-2*k));k<1?requestAnimationFrame(f):r()};
+  requestAnimationFrame(f)});
+const send=async()=>{
+  const me=++run;let d=0;put(0);sys.dataset.s=0;say.textContent='The wallet app sends the payment.';await wait(500);
+  for(let i=0;i<steps.length;i++){
+    if(me!==run)return;await move(d,steps[i].at,me);if(me!==run)return;
+    d=steps[i].at;sys.dataset.s=i+1;say.textContent=steps[i].t;await wait(1500);
+  }
+  if(me!==run)return;put(0);sys.dataset.s=6;say.textContent='Done. The wallet shows the payment as paid.';pay.textContent='Send another';
+};
+pay.addEventListener('click',send);$('tap').addEventListener('click',send);
+const copy=$('copy');
+copy.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText('minjiisminji6@gmail.com');copy.textContent='Copied'}
+  catch{const r=document.createRange();r.selectNodeContents(document.querySelector('.mail'));const s=getSelection();s.removeAllRanges();s.addRange(r);copy.textContent='Selected, now press copy'}
+  setTimeout(()=>copy.textContent='Copy email address',2200);
+});
+}
+</script>
+</body>
+</html>
